@@ -7,7 +7,7 @@ window.KAMRASA_CONFIG = {
   name: "Kamrasa Cafe",
   tagline: "Kalo su duduk, lupa pulang.",
   siteUrl: "https://nokensoft.github.io/kamrasa/",
-  address: "",          // contoh: "Jl. ..., Kota Jayapura, Papua"
+  address: "Nabire, Papua Tengah", // ganti dengan alamat lengkap
   mapsUrl: "",          // link Google Maps
   mapsEmbed: "",        // src iframe embed Google Maps (opsional)
   hours: "",            // contoh: "Setiap hari, 10.00 – 23.00 WIT"

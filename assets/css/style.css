@@ -70,3 +70,6 @@ body { -webkit-font-smoothing: antialiased; }
 /* Scrollbar tab menu */
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
+
+/* Bebas Neue: judul tegak, sedikit renggang (mengikuti poster "USE IT") */
+.font-display { letter-spacing: 0.02em; font-weight: 400; }

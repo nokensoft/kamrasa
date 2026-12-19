@@ -34,7 +34,7 @@ Situs statis multi halaman (HTML + Tailwind CSS CDN + Alpine.js + Font Awesome),
 | Paper | `#F4F2EE` | Latar halaman |
 | Ink | `#1B1B18` | Teks |
 
-Font: **Abril Fatface** (judul) dan **DM Sans** (teks), via fonts.bunny.net.
+Font: **Bebas Neue** (judul, mengikuti poster "USE IT" di dinding cafe) dan **DM Sans** (teks), via fonts.bunny.net.
 
 ## Aset
 

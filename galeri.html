@@ -145,9 +145,13 @@
       </div>
     </div>
     <div class="border-t border-white/10">
-      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-5 text-xs text-white/50 sm:flex-row sm:justify-between lg:px-8">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-5 text-xs text-white/50 lg:px-8">
         <p>&copy; <span x-data x-text="new Date().getFullYear()">2026</span> Kamrasa Cafe. Semua hak dilindungi.</p>
-        <p>Website oleh <a href="https://nokensoft.com" class="underline hover:text-white">Nokensoft</a></p>
+        <p class="flex items-center gap-1.5">Powered by
+          <a href="https://nokensoft.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 font-semibold text-white/80 hover:text-white">
+            <img src="assets/img/partner/nokensoft-logo.png" alt="" class="h-4 w-auto" width="15" height="16">Nokensoft.com
+          </a>
+        </p>
       </div>
     </div>
   </footer>

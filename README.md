@@ -8,14 +8,16 @@ Situs statis multi halaman (HTML + Tailwind CSS CDN + Alpine.js + Font Awesome),
 
 ## Halaman
 
-| File | Isi |
-| --- | --- |
-| `index.html` | Beranda: hero, menu andalan, cerita bar, menu transparan, galeri ringkas, CTA |
-| `menu.html` | Menu lengkap dengan pencarian, filter kategori, filter rekomendasi, kartu menu asli + unduh PDF |
-| `galeri.html` | Galeri foto dengan lightbox |
-| `tentang.html` | Cerita dan nilai Kamrasa |
-| `kontak.html` | Info kontak + QR code ke website |
-| `404.html` | Halaman tidak ditemukan |
+| URL | File | Isi |
+| --- | --- | --- |
+| `/` | `index.html` | Beranda: hero, menu andalan, cerita bar, menu transparan, galeri ringkas, CTA |
+| `/menu/` | `menu/index.html` | Menu lengkap dengan pencarian, filter kategori, filter rekomendasi, kartu menu asli + unduh PDF |
+| `/galeri/` | `galeri/index.html` | Galeri foto dengan lightbox |
+| `/tentang/` | `tentang/index.html` | Cerita dan nilai Kamrasa |
+| `/kontak/` | `kontak/index.html` | Info kontak, petunjuk arah Google Maps, QR code ke website |
+| | `404.html` | Halaman tidak ditemukan |
+
+Setiap halaman ada di subfolder sendiri supaya URL tanpa `.html`. File `menu.html`, `galeri.html`, `tentang.html`, `kontak.html` di root hanya pengalih ke URL baru. Halaman di subfolder memakai path `../assets/...`.
 
 ## Mengubah konten
 

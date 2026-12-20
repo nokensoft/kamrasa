@@ -59,11 +59,14 @@ document.addEventListener("alpine:init", () => {
     },
   }));
 
+  // Prefix path aset untuk halaman di subfolder (mis. ../)
+  const base = document.querySelector('meta[name="kamrasa-base"]')?.content || "";
+
   Alpine.data("featured", () => ({
     items() {
       const out = [];
       window.KAMRASA_MENU.categories.forEach((c) =>
-        c.items.forEach((i) => i.img && !i.hideFeatured && out.push({ ...i, cat: c.name }))
+        c.items.forEach((i) => i.img && !i.hideFeatured && out.push({ ...i, img: base + i.img, cat: c.name }))
       );
       return out;
     },

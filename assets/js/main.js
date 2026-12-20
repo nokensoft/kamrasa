@@ -4,6 +4,13 @@ document.addEventListener("alpine:init", () => {
 
   Alpine.store("site", {
     cfg,
+    // Link langsung ke mode petunjuk arah Google Maps (rute dari lokasi pengunjung ke cafe)
+    get directionsLink() {
+      const dest = cfg.mapsDestination || cfg.address || cfg.name;
+      return dest
+        ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}`
+        : "";
+    },
     get waLink() {
       return cfg.whatsapp ? `https://wa.me/${cfg.whatsapp}` : "";
     },

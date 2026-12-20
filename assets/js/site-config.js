@@ -8,7 +8,10 @@ window.KAMRASA_CONFIG = {
   tagline: "Kalo su duduk, lupa pulang.",
   siteUrl: "https://nokensoft.github.io/kamrasa/",
   address: "Nabire, Papua Tengah", // ganti dengan alamat lengkap
-  mapsUrl: "",          // link Google Maps
+  // Tujuan petunjuk arah Google Maps. Paling akurat pakai koordinat "lat,lng"
+  // (klik kanan lokasi di Google Maps, salin angka koordinatnya), contoh: "-3.3650,135.4960".
+  mapsDestination: "Kamrasa Cafe, Nabire, Papua Tengah",
+  mapsUrl: "",          // (opsional) link Google Maps lain; jika kosong dipakai link petunjuk arah
   mapsEmbed: "",        // src iframe embed Google Maps (opsional)
   hours: "",            // contoh: "Setiap hari, 10.00 – 23.00 WIT"
   whatsapp: "",         // format internasional tanpa +, contoh: "6281234567890"
